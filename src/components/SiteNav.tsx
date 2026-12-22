@@ -7,7 +7,7 @@ import { locations } from "@/content/locations";
 import { profile } from "@/content/profile";
 
 export default function SiteNav() {
-  const pathname = usePathname();
+  const pathname = usePathname().replace(/(.)\/$/, "$1");
   const [openOn, setOpenOn] = useState<string | null>(null);
   // Tied to the path, so following a link closes the menu.
   const open = openOn === pathname;

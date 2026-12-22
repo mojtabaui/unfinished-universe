@@ -17,7 +17,7 @@ function modeOf(pathname: string): StageMode | null {
 }
 
 export default function Stage() {
-  const pathname = usePathname();
+  const pathname = usePathname().replace(/(.)\/$/, "$1");
   const router = useRouter();
   const canvas = useRef<HTMLCanvasElement>(null);
   const label = useRef<HTMLDivElement>(null);

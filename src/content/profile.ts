@@ -5,7 +5,7 @@ export const profile = {
   name: "Mojtaba Yazdanpanah",
   role: "Senior Product Designer & Project Manager",
   tagline: "A little world by Mojtaba Yazdanpanah",
-  resume: "/resume/Mojtaba_Yazdanpanah_CV.pdf",
+  resume: (process.env.NEXT_PUBLIC_BASE_PATH ?? "") + "/resume/Mojtaba_Yazdanpanah_CV.pdf",
 
   intro: [
     "I'm a product designer interested in understanding people, building meaningful digital experiences, and exploring the intersection of design and technology.",

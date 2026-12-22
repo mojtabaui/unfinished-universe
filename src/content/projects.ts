@@ -371,7 +371,7 @@ function fromLegacy(p: LegacyProject): Project {
     machine: x.machine,
     cover: p.coverImage
       ? {
-          src: p.coverImage.replace("/assets/projects/", "/projects/"),
+          src: p.coverImage.replace("/assets/projects/", `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/projects/`),
           alt: `${x.name}: screens from the project`,
           caption: `${x.name}, selected screens.`,
         }
